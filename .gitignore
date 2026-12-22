@@ -1,0 +1,6 @@
+# Generated output artifacts (never the source entry.txt at the repo root)
+/output/
+*.pyc
+__pycache__/
+.DS_Store
+.env
